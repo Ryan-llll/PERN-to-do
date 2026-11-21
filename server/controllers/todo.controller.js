@@ -29,7 +29,7 @@ const create_todo = (req, res) => {
 
     res.status(201).json({ success: true, data: todo })
 }
-
+ 
 const update_todo = (req, res) => {
     const { id } = req.params
     const { title, completed } = req.body ?? {}
